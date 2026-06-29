@@ -1,0 +1,25 @@
+/* Remove rectangle/focus outline from everything including SVG */
+*:focus,
+svg:focus,
+svg *:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+@keyframes blink-highlight {
+  0%, 100% {
+    box-shadow: 0 0 0 2px #938e8d;
+  }
+  50% {
+    box-shadow: 0 0 0 4px #938e8d;
+  }
+}
+
+.blink-3-times {
+  animation: blink-highlight 0.4s ease-in-out 5;
+  border-radius: 20px;
+}
+.apexcharts-series path.blink-bar {
+  animation: blink 0.6s ease-in-out 3;
+}
+
+
